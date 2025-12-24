@@ -1,0 +1,8 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "description" : "This API is use for generate eth wallets and integrate with erc-721 tokens",
+    "version" : "0.1.0",
+    "title" : "nftrade.api"
+  }
+}

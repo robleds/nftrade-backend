@@ -1,0 +1,35 @@
+{
+  "name": "nftrade-api",
+  "version": "0.1.0",
+  "description": "Rest API to interact with smart contracts",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node ./bin/server.js",
+    "deploy": "node ./bin/server.js"
+  },
+  "keywords": [],
+  "author": "Flavio Gouvea",
+  "dependencies": {
+    "bip39": "^3.0.2",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "ethereumjs-util": "^6.2.0",
+    "ethers": "^4.0.45",
+    "express": "^4.17.1",
+    "hdkey": "^1.1.1",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.10.2",
+    "swagger-node-express": "^2.1.3",
+    "swagger-ui-express": "^4.1.3",
+    "truffle-hdwallet-provider": "^1.0.17"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.2"
+  },
+  "engines": {
+    "node": "10.x"
+  }
+}
